@@ -1,0 +1,16 @@
+body { background:#0f172a; color:#fff; font-family:Arial; }
+.container { width:900px; margin:auto; padding:20px; }
+h2 { color:#90cdf4; }
+.btn, .btn-sm {
+    padding:10px 15px; background:#2563eb; color:white; text-decoration:none;
+    border-radius:6px;
+}
+table { width:100%; border-collapse:collapse; margin-top:20px; }
+table th, table td {
+    border:1px solid #334155; padding:10px;
+}
+input, textarea {
+    width:100%; padding:10px; margin-bottom:15px;
+    background:#1e293b; color:white; border:1px solid #475569;
+}
+button { padding:10px; background:#2563eb; color:white; border:0; cursor:pointer; }

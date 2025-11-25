@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Campaign Analytics</h2>
+
+<p>Total Targets: {{ total }}</p>
+<p>Clicked Link: {{ clicked }}</p>
+<p>Submitted Info: {{ submitted }}</p>
+
+<canvas id="chart" height="120"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+new Chart(document.getElementById('chart'), {
+    type: 'bar',
+    data: {
+        labels: ['Clicked', 'Submitted'],
+        datasets: [{
+            label: 'User Actions',
+            data: [{{ clicked }}, {{ submitted }}],
+            backgroundColor: ['#007bff', '#ff4d4d']
+        }]
+    }
+});
+</script>
+{% endblock %}

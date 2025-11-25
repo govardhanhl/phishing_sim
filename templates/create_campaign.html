@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Create Phishing Campaign</h2>
+
+<form method="POST">
+    <label>Subject</label>
+    <input name="subject" required>
+
+    <label>Email Body (use {{link}} for tracking link)</label>
+    <textarea name="body" required></textarea>
+
+    <label>Target Emails (comma separated)</label>
+    <input name="targets" required>
+
+    <button type="submit" class="btn">Send Campaign</button>
+</form>
+{% endblock %}

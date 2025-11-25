@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Phishing Simulation Campaigns</h2>
+<a href="/create" class="btn">➕ Create New Campaign</a>
+
+<table>
+    <tr><th>ID</th><th>Subject</th><th>Date</th><th>Dashboard</th></tr>
+    {% for c in campaigns %}
+    <tr>
+        <td>{{ c.id }}</td>
+        <td>{{ c.subject }}</td>
+        <td>{{ c.created_at }}</td>
+        <td><a href="/dashboard/{{ c.id }}" class="btn-sm">View</a></td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

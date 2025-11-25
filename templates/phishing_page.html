@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Secure Login</h2>
+<p>Your session has expired. Please re-login.</p>
+
+<form method="POST" action="/submit_login/{{ cid }}">
+    <input name="email" placeholder="Email" required>
+    <input name="password" type="password" placeholder="Password" required>
+    <button type="submit" class="btn">Login</button>
+</form>
+{% endblock %}
